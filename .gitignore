@@ -1,0 +1,27 @@
+# Build folders
+build/
+build-*/
+debug/
+release/
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Generated Qt files
+.qmake.stash
+Makefile*
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Local editor settings
+.vs/
+.vscode/
+*.user
